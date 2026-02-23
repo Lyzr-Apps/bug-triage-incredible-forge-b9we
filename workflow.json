@@ -1,0 +1,22 @@
+{
+  "workflow": "Bug Triage Application",
+  "nodes": [
+    { "id": "input_node", "type": "Input", "label": "Bug Report Input", "nodeCategory": "input" },
+    { "id": "manager_agent", "type": "Agent", "label": "Bug Triage Manager", "nodeCategory": "agent" },
+    { "id": "classification_agent", "type": "Agent", "label": "Bug Classification Agent", "nodeCategory": "agent" },
+    { "id": "root_cause_agent", "type": "Agent", "label": "Root Cause Analyst Agent", "nodeCategory": "agent" },
+    { "id": "prioritization_agent", "type": "Agent", "label": "Prioritization Agent", "nodeCategory": "agent" },
+    { "id": "status_update_agent", "type": "Agent", "label": "Status Update Agent", "nodeCategory": "agent" },
+    { "id": "output_node", "type": "Output", "label": "Triage Result Output", "nodeCategory": "end" }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "classification_agent" },
+    { "source": "manager_agent", "target": "root_cause_agent" },
+    { "source": "manager_agent", "target": "prioritization_agent" },
+    { "source": "classification_agent", "target": "output_node" },
+    { "source": "root_cause_agent", "target": "output_node" },
+    { "source": "prioritization_agent", "target": "output_node" },
+    { "source": "input_node", "target": "status_update_agent" }
+  ]
+}

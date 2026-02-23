@@ -1,0 +1,14 @@
+{
+  "agent_name": "Bug Classification Agent",
+  "agent_id": "699bfce8ba31c66d41d75180",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "bug_type": { "type": "string", "description": "One of: UI, Logic, Performance, Security, Data, Integration" },
+    "severity": { "type": "string", "description": "One of: Critical, High, Medium, Low" },
+    "affected_components": { "type": "array", "items": { "type": "string" }, "description": "List of affected system components" },
+    "classification_reasoning": { "type": "string", "description": "Brief explanation of why this classification was chosen" },
+    "confidence_score": { "type": "number", "description": "Classification confidence from 0 to 100" }
+  }
+}

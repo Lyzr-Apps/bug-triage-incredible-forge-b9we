@@ -1,0 +1,30 @@
+{
+  "agent_name": "Status Update Agent",
+  "agent_id": "699bfd16ba31c66d41d75198",
+  "description": "Updates bug tracking status and generates status change summaries with next-step recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "previous_status": "string",
+    "new_status": "string",
+    "transition_valid": "boolean",
+    "status_summary": "string",
+    "next_steps": [
+      "string"
+    ],
+    "estimated_time_to_next": "string",
+    "concerns": "string"
+  },
+  "example_response": {
+    "previous_status": "The status before the update",
+    "new_status": "The new status after update",
+    "transition_valid": false,
+    "status_summary": "Summary of what this status change means",
+    "next_steps": [
+      "sample string"
+    ],
+    "estimated_time_to_next": "Estimated time to next status transition",
+    "concerns": "Any concerns about this transition"
+  }
+}

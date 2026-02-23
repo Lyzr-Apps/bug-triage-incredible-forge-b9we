@@ -1,0 +1,17 @@
+{
+  "agent_name": "Prioritization Agent",
+  "agent_id": "699bfce92efdce1c246e3808",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "urgency_score": { "type": "number", "description": "Urgency score from 1-10" },
+    "impact_score": { "type": "number", "description": "Impact score from 1-10" },
+    "business_criticality": { "type": "number", "description": "Business criticality from 1-10" },
+    "overall_priority_score": { "type": "number", "description": "Overall priority from 1-100" },
+    "queue_position": { "type": "string", "description": "P0-Immediate, P1-High, P2-Medium, or P3-Low" },
+    "resolution_timeline": { "type": "string", "description": "Recommended resolution timeline" },
+    "resource_recommendation": { "type": "string", "description": "Suggested team size and skill set" },
+    "priority_reasoning": { "type": "string", "description": "Brief explanation of priority calculation" }
+  }
+}

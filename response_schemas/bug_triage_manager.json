@@ -1,0 +1,24 @@
+{
+  "agent_name": "Bug Triage Manager",
+  "agent_id": "699bfd15ba31c66d41d75196",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "executive_summary": { "type": "string", "description": "High-level summary of the triage findings" },
+    "bug_type": { "type": "string", "description": "Classified bug type" },
+    "severity": { "type": "string", "description": "Severity level" },
+    "affected_components": { "type": "array", "items": { "type": "string" }, "description": "List of affected components" },
+    "root_cause": { "type": "string", "description": "Root cause hypothesis" },
+    "pattern_match": { "type": "string", "description": "Matched failure pattern" },
+    "recommended_fixes": { "type": "array", "items": { "type": "string" }, "description": "Actionable fix recommendations" },
+    "prevention_measures": { "type": "array", "items": { "type": "string" }, "description": "Prevention measures" },
+    "urgency_score": { "type": "number", "description": "Urgency score 1-10" },
+    "impact_score": { "type": "number", "description": "Impact score 1-10" },
+    "overall_priority_score": { "type": "number", "description": "Overall priority 1-100" },
+    "queue_position": { "type": "string", "description": "Queue position P0-P3" },
+    "resolution_timeline": { "type": "string", "description": "Recommended resolution timeline" },
+    "resource_recommendation": { "type": "string", "description": "Resource recommendation" },
+    "confidence_score": { "type": "number", "description": "Overall confidence score" }
+  }
+}

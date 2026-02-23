@@ -1,0 +1,54 @@
+{
+  "agent_name": "Bug Triage Manager",
+  "agent_id": "699bfd15ba31c66d41d75196",
+  "description": "Coordinates classification, root cause analysis, and prioritization sub-agents; aggregates their outputs into a unified triage report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "bug_type": "string",
+    "severity": "string",
+    "affected_components": [
+      "string"
+    ],
+    "root_cause": "string",
+    "pattern_match": "string",
+    "recommended_fixes": [
+      "string"
+    ],
+    "prevention_measures": [
+      "string"
+    ],
+    "urgency_score": "number",
+    "impact_score": "number",
+    "overall_priority_score": "number",
+    "queue_position": "string",
+    "resolution_timeline": "string",
+    "resource_recommendation": "string",
+    "confidence_score": "number"
+  },
+  "example_response": {
+    "executive_summary": "High-level summary of the triage findings",
+    "bug_type": "Classified bug type",
+    "severity": "Severity level",
+    "affected_components": [
+      "sample string"
+    ],
+    "root_cause": "Root cause hypothesis",
+    "pattern_match": "Matched failure pattern",
+    "recommended_fixes": [
+      "sample string"
+    ],
+    "prevention_measures": [
+      "sample string"
+    ],
+    "urgency_score": 0,
+    "impact_score": 0,
+    "overall_priority_score": 0,
+    "queue_position": "Queue position P0-P3",
+    "resolution_timeline": "Recommended resolution timeline",
+    "resource_recommendation": "Resource recommendation",
+    "confidence_score": 0
+  }
+}

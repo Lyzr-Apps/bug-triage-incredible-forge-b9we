@@ -1,0 +1,45 @@
+{
+  "workflow": "Bug Triage Application",
+  "agents": {
+    "bug_classification_agent": {
+      "agent_id": "699bfce8ba31c66d41d75180",
+      "name": "Bug Classification Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "root_cause_analyst_agent": {
+      "agent_id": "699bfce85a7ff8fc89ed8c0f",
+      "name": "Root Cause Analyst Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "prioritization_agent": {
+      "agent_id": "699bfce92efdce1c246e3808",
+      "name": "Prioritization Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "bug_triage_manager": {
+      "agent_id": "699bfd15ba31c66d41d75196",
+      "name": "Bug Triage Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699bfce8ba31c66d41d75180",
+        "699bfce85a7ff8fc89ed8c0f",
+        "699bfce92efdce1c246e3808"
+      ]
+    },
+    "status_update_agent": {
+      "agent_id": "699bfd16ba31c66d41d75198",
+      "name": "Status Update Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

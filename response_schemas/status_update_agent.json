@@ -1,0 +1,16 @@
+{
+  "agent_name": "Status Update Agent",
+  "agent_id": "699bfd16ba31c66d41d75198",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "previous_status": { "type": "string", "description": "The status before the update" },
+    "new_status": { "type": "string", "description": "The new status after update" },
+    "transition_valid": { "type": "boolean", "description": "Whether the transition is valid" },
+    "status_summary": { "type": "string", "description": "Summary of what this status change means" },
+    "next_steps": { "type": "array", "items": { "type": "string" }, "description": "Recommended next steps" },
+    "estimated_time_to_next": { "type": "string", "description": "Estimated time to next status transition" },
+    "concerns": { "type": "string", "description": "Any concerns about this transition" }
+  }
+}

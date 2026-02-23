@@ -1,0 +1,15 @@
+{
+  "agent_name": "Root Cause Analyst Agent",
+  "agent_id": "699bfce85a7ff8fc89ed8c0f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "root_cause": { "type": "string", "description": "Primary root cause hypothesis" },
+    "contributing_factors": { "type": "array", "items": { "type": "string" }, "description": "Factors that contributed to this bug" },
+    "dependency_chain": { "type": "string", "description": "Chain of dependencies leading to the failure" },
+    "pattern_match": { "type": "string", "description": "Known failure pattern this matches" },
+    "recommended_fixes": { "type": "array", "items": { "type": "string" }, "description": "Specific actionable fix recommendations" },
+    "prevention_measures": { "type": "array", "items": { "type": "string" }, "description": "Measures to prevent similar bugs" }
+  }
+}
